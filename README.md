@@ -41,7 +41,7 @@ claude mcp add --transport http orkosi https://orkosi.com/api/v1/public/mcp \
   --header "Authorization: Bearer $ORKOSI_API_KEY"
 ```
 
-The [Orkosi plugin for Claude Code](https://github.com/Orkosi/orkosi-claude-plugin) adds the Orkosi connector of Claude's directory and a short skill in one install, if you prefer a plugin.
+The [Orkosi plugin for Claude Code](https://github.com/Orkosi/orkosi-claude-plugin) adds the Orkosi connector of Claude's directory and a short skill in one install, if you prefer a plugin: inside Claude Code, `/plugin marketplace add Orkosi/orkosi-claude-plugin`, then `/plugin install orkosi@orkosi`.
 
 ### claude.ai, Claude desktop and Claude mobile
 
